@@ -2,6 +2,80 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.2.1",
+      "date": "2026-12-06",
+      "title": {
+        "zh": "课程主页、成绩计算、勋章墙与全平台客户端升级",
+        "en": "Course pages, grade calculator, badge wall and multi-platform client upgrades"
+      },
+      "changes": [
+        {
+          "zh": "课程主页与成绩计算器：每门课现已拥有独立主页，集中展示成绩、日期、大纲与课程通知，支持本学期 GPA 估算与成绩模拟；成绩计划支持重复考核拆分、M 次取最好 N 次和单项及格线，并提供一键满分与输入提示；考后今日页会引导录分，课程页新增课程评价。",
+          "en": "Course pages and grade calculator: Each course now has its own page uniting grades, dates, syllabi and notices, with term GPA estimates and grade simulation. Plans support split assessments, best N of M and must-pass rules, one-tap full marks and score hints. Today follows up after exams to record marks, and courses support ratings."
+        },
+        {
+          "zh": "官方期末考试与信息核实：接入 UTM 教务处官方期末考试安排，重设计网页端考试日历，并与个人编辑和课程公告按来源优先级统一整合；尚未核实的考试时间、教室和作业日期会显示问号提示；支持隐藏好友可见的考场信息，并可忽略误提取的大纲日期。",
+          "en": "Official finals and verification marks: Official UTM Registrar final exam schedules now join personal edits and course notices in a redesigned web exam calendar with clear source priority. Unverified exam times, rooms and coursework dates show a question-mark hint. You can hide your exam room from friends and ignore wrongly extracted dates."
+        },
+        {
+          "zh": "今日页与校历改版：网页端今日页重新设计，分为动态抬头、待办提醒与好友面板，文案更精炼；考试打气取消次数限制，并在考试日汇总来自好友的打气数量；校历页全新改版，订阅日历可选包含校历日期，全天事件导出更贴合系统日历。",
+          "en": "Redesigned Today and academic calendar: The web Today page is rebuilt with a calmer header, needs-you cards and a friends panel. Exam cheers no longer have a tap limit and show an exam-day summary by friend. The academic calendar page is redesigned, subscribed feeds can include official academic dates, and all-day exports behave cleanly."
+        },
+        {
+          "zh": "课表截图与 PDF 导入：识别结果改用全新的并排复核界面，可对照原图编辑并选择学期起止日期，识别更快且失败时自动重试；新手引导与 AI 助手共享同一导入流程，改善了多语言课程名与中文周次识别，并新增多所加拿大高校的基础适配。",
+          "en": "Timetable screenshot and PDF import: Recognition now opens in a side-by-side review screen with term start and end dates, faster parsing and automatic retry on failure. Onboarding and the assistant share the same import flow, with better multi-script course names, Chinese week handling and basic support for more Canadian universities."
+        },
+        {
+          "zh": "AI 助手升级：网页端助手采用全新单栏与桌面宽屏布局，配备流动标志、步骤清单与深度思考开关；现可查询学校官方课程目录、往期选课记录与整学期课表概览，按所在校区识别课程代码，回答语言跟随提问并在回复保存失败时明确提醒。",
+          "en": "AI assistant upgrade: The web assistant features a new single-column and desktop layout with a flowing mark, step checklist and deep-thinking toggle. It can now look up official university calendars, past-term course history and whole-term schedule overviews, match short course codes to your campus, reply in your language and warn if saving fails."
+        },
+        {
+          "zh": "学期回顾与勋章墙：学期回顾改由服务端统一结算并重设计画面，新增补算往期学期回顾功能；推出珐琅质感勋章墙，最多可佩戴 3 枚勋章在个人主页、名片与好友页展示，并可查看好友成就与解锁时间；团队成员名称旁新增「官方」标识。",
+          "en": "Semester recap and badge wall: Semester recaps are now calculated on the server with redesigned story scenes, plus a late recap option from an uploaded timetable. Collect enamel-style badges on your badge wall, wear up to three on profiles and cards, and view friends' achievements with unlock dates. Team members now carry an official badge."
+        },
+        {
+          "zh": "聊天与贴纸：支持 2 分钟内撤回自己发出的消息，以及单选或多选「仅对我删除」，隐藏消息不会出现在会话预览、未读数和搜索结果中；新增消息多选复制、逐条转发与含照片的合并转发；表情广场增设官方分区，支持单独收藏包内贴纸与批量上传贴纸。",
+          "en": "Chat and stickers: Recall your own messages within two minutes or delete messages just for yourself, keeping them out of previews, unread counts and search. Multi-select adds copy, single forwarding and merged chat records with photos. The sticker plaza adds an official section, single-sticker saving from packs and multi-upload."
+        },
+        {
+          "zh": "RUFREE 码与 Apple 登录：推出动态粒子「RUFREE 码」扫码登录，已登录手机可一键批准网页端或桌面端登录，好友邀请码同步换上同款视觉；网页端与客户端支持通过 Apple 登录及账号绑定合并，并在消息页新增异常登录安全提醒与可选登录动效。",
+          "en": "RUFREE code and Apple sign-in: Sign in on web or desktop by scanning an animated particle RUFREE code from a signed-in phone, with matching art for friend invite codes. Sign in with Apple and account linking are now available across web and apps, alongside unusual sign-in security notices in Messages and selectable sign-in animations."
+        },
+        {
+          "zh": "壁纸库与文件管理：新增官方预设壁纸库，提供浅色深色自适应壁纸、使用前预览、作者署名与 HDR 标识；个人主页支持跨学期课程查看，好友课表支持限时查看；设置页新增文件管理，可集中预览和清理资料库、AI 与聊天附件。",
+          "en": "Wallpaper library and file manager: Browse a curated preset wallpaper library with light and dark adaptive pairs, previews, artist credits and HDR badges. Profiles support multi-term course views and timed friend timetable reveals. Settings adds a file manager to preview or remove library, AI and chat attachments."
+        },
+        {
+          "zh": "自习室改进：进入自习室时默认静音，点击后再开启声音；移动端锁屏或切到后台时可持续保座计时；画中画迷你窗口支持自适应尺寸与任务进度内环，并补充跨时区时钟显示。",
+          "en": "Study room refinements: Study rooms now open muted until you enable sound, and mobile sessions keep counting while locked or in the background. The picture-in-picture mini window adapts its size with a segmented task ring, alongside cross-timezone clock support."
+        },
+        {
+          "zh": "iPhone 与 Apple Watch：RUFREE iPhone 版已正式上架 App Store（暂未上架中国大陆地区）；iPhone 聊天推送改为每条消息独立横幅并附带发送者头像，App 角标按未读消息数显示；灵动岛按上课阶段自动切换内容；Apple Watch 伴侣应用与表盘小组件重设计，支持直接回应邀约通知。",
+          "en": "iPhone and Apple Watch: RUFREE for iPhone is now on the App Store (not yet in mainland China). Chat notifications appear as separate banners with sender avatars and badge counts reflect unread messages. Dynamic Island now switches views by class phase, and the Apple Watch companion app and complications are redesigned with direct invitation actions."
+        },
+        {
+          "zh": "macOS 2.1 与轻量版：macOS 客户端全面采用 Apple 公证签名；最新 2.1.3 提供通用安装程序与紧凑轻量版（应用内可随时切换稳定版与轻量版），新增 8 种待机屏幕画面、全局快捷键与截图标注工具、默认开启的开机自启、新版成绩计算器、自习室、勋章墙与消息撤回。",
+          "en": "macOS 2.1 and Lite edition: macOS builds are now notarized by Apple. Version 2.1.3 brings a universal installer and a compact Lite edition you can switch to from the menu, adding eight Standby faces, global shortcuts and screenshot annotation tools, launch at login, the new grade calculator, study rooms, badge wall and message recall."
+        },
+        {
+          "zh": "Windows 轻量版 0.2.0：Windows 客户端重做为轻量版，整合课表、消息、独立聊天窗口、原生扫码登录与系统托盘通知，内置全局快捷键和多屏截图工具（支持标注、钉图、取字、长截图与可选翻译），同时提供安装版与免安装版。",
+          "en": "Windows Lite 0.2.0: The Windows client is rebuilt as RUFREE Lite 0.2.0 with timetables, messaging, standalone chat windows, native QR sign-in and tray notifications, plus global shortcuts and a multi-screen capture tool with annotations, pinning, text extraction, scrolling capture and optional translation, in installer and portable builds."
+        },
+        {
+          "zh": "Android 核心功能补齐：连续升级带来 Google 与 Apple 登录、原生 RUFREE 码扫描、重做的周视图与今日页日出日落天幕、课程主页与成绩计算器、自习室与离线白噪音、床头常亮待机、系统日历同步、勋章墙、聊天背景与独立更新日志页。",
+          "en": "Android core parity: Releases through 1.4 add Google and Apple sign-in, native RUFREE code scanning, a redesigned week view and sunrise-to-sunset Today sky, course pages and grade calculator, study rooms with offline ambient sound, bedside Standby mode, native calendar sync, the badge wall, chat wallpapers and a dedicated release notes screen."
+        },
+        {
+          "zh": "Android 1.4.4 体验打磨：新增通知栏直接回复与标为已读、单设备推送开关与分类通知渠道、点击推送直达详情、聊天拍照与草稿保存、会话置顶与滑动手势、无边框图片消息、同课同学与设置页重做，并缩小安装包体积约三分之一且加快冷启动。",
+          "en": "Android 1.4.4 polish: Added inline notification replies and mark-as-read, per-device push switches and notification channels, tapping pushes to open details, in-chat camera and message drafts, pinned chats and swipe gestures, borderless photo messages, redesigned classmates and settings screens, plus a smaller APK and faster cold start."
+        },
+        {
+          "zh": "隐私、安全与稳定性：新增聊天拉黑用户与不当内容举报，Apple 客户端支持自助删除账号；网页端退出登录仅结束当前浏览器会话；更新隐私政策与使用条款以说明活跃记录、AI 处理与不当内容规范，接入匿名崩溃与错误上报，并压缩界面图标以加快首屏加载。",
+          "en": "Privacy, safety and reliability: Block users or report objectionable messages, and delete your account directly from the Apple apps. Web sign-out now ends only the current browser session. Privacy and terms notices cover basic activity records, AI processing and abuse rules, anonymous crash and error reporting aid fixes, and lighter logos speed up loads."
+        }
+      ]
+    },
+    {
       "version": "0.2.0",
       "date": "2026-11-13",
       "title": {
