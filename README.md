@@ -8,13 +8,285 @@ Public, user-facing release notes for RUFREE.
 
 Reviewed public updates only; this is not a live deployment status.
 
-最新公开版本 · Latest public version: **0.2.1**
+## 📲 下载 · Download
+
+| 设备 Device | 版本 Version | 下载 |
+| --- | --- | --- |
+| **Android** | 1.7.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.7.4/RUFREE-Android-1.7.4.apk)** |
+| **Mac** | 2.1.3 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.3/rufreemacos-installer2.1.3.dmg)** |
+| **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
+| **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
+
+> 直接点上面表格里的链接即可。**不要**点页面上方绿色的 Code → Download ZIP，那里面没有 App。
+> 中国大陆区 App Store 暂未上架，可使用[网页版](https://web.rufree.app)。
+
+## 🆕 客户端最新更新
+
+### Android 1.7.4 · 2026-12-08
+
+**新增**
+- “合作应用”：查看和我们合作的网站，在应用内用手机浏览器打开。
+- “连接 ChatGPT”：按步骤连接；连上后在同一页选择它能读什么，或断开。
+- 设置里可以管理授权过的应用，绑定和解绑 Google / Apple 登录。
+- 编辑资料可以填生日、考试偏好，并显示用户名更换限制。
+- 补课日提示：显示“补周几的课”和对应课程（未核实，原课表不动）。
+
+**修复**
+- 在手机上保存资料不再清掉已填的生日。以前被清掉的需要重新填一次。
+- 关掉手机日历同步后，之前写进去的日程会一起移除。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.7.3 · 2026-12-08
+
+**新增**
+- 多账号快捷切换：一台手机最多保留 3 个账号，长按底部“我的”或在“我的”页点“切换账号”即可切换，带新的切换动画。只接收当前账号的通知。
+- 手机日历同步可以分别选择写入内容：课程与自建日程、考试与测验、作业截止、其他重要截止、学校校历。全天事项不再提醒。
+
+**改进**
+- 约时间页重新设计：点头像选人，活动、时间和时长一点即选。
+- “考试与截止”“任务”“群组”页面更清楚；课程页先显示缓存内容，打开更快。
+
+**修复**
+- 换账号后两个人的课表不再混在手机日历里；清理日历明显变快。
+- 下一节课提醒按时到达（之前在 Android 14 及以上可能晚到一小时）。
+- 删掉的评分项不再自己回来；课程日程表不再顶替评分大纲。
+- 已归档的课程文件不再一直显示“分析中”。
+
+#### 1.7.2 · 2026-12-07
+
+**新增**
+- 支持 passkey：可以用指纹或面容直接登录，在“设置 → 安全”里添加和管理。新添加的 passkey 会按手机品牌命名（如 Xiaomi Passkey）。
+
+**修复**
+- 小米、Redmi、POCO 手机的桌面小组件不再显示几百小时的倒计时，改为显示开始或结束时间。
+- 课程公告里确认过的作业日期不再标为“未核实”。
+- 通知页的分类栏不再和上方的切换条贴在一起。
+
+#### 1.7.1 · 2026-12-07
+
+**修复**
+- 士嘉堡校区（UTSC，如 CSCA08H3）的课程现在能用成绩计算、任务课程代码、学校同步和课程图标。
+- 聊天设置页拉满时，头像和名字往下移，顶部不再拥挤。
+
+#### 1.7.0 · 2026-12-07
+
+**新增**
+- 一键同步学校课表：在课表版本页登录一次 ACORN 和 Quercus，课表、课程公告、作业时间、课程大纲一起带进来。上传前先给你核对；课表和现在的不一样时按学期选择保留还是替换；上传可以放到后台。密码只在学校自己的页面输入，不经过 RUFREE。
+- 非多大课程有提示：课程页顶部说明哪些功能不完整，并收起用不了的成绩、评价和 Quercus 通知。
+
+**修复**
+- 群聊设置页拉满时头像不再顶进状态栏。
+
+#### 1.6.1 · 2026-12-07
+
+**新增**
+- 群聊设置页重做：右上角直接打开整页设置，搜索、置顶、静音一目了然，通知可分级、可暂停，成员和照片更好看
+- 从 Quercus 作业列表导入的截止时间会注明来源（未核实），日期不对可以忽略；可单独设置它的推送和邮件
+
+[查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
+
+</details>
+
+### Mac 2.1.3 · 2026-12-06
+
+RUFREE macOS 2.1.3：新增默认开启的开机自启、新版成绩计算器、自习室、徽章墙，并完善「RUFREE 官方」全场景展示。
+
+本次更新
+
+• 开机自启（默认开启）：设置 › 通用 › 开机自启，首次启动自动加入 macOS 登录项；若在系统设置里手动关闭会尊重你的选择，支持状态同步与一键跳转登录项设置。
+• 课程与新版成绩计算器：修复最优 N 选 M 组（如 12 选 10）、小权重精度与满额锁定，支持目标成绩反推、GPA 预览、What-if 模拟与裸小数字输入提示。
+• 自习室与徽章墙：新增完整自习室（专注计时、导入任务、邀请好友、成员状态与统计）与徽章墙（佩戴 3 枚徽章并在个人页/好友页展示）。
+• 考试页与今日页增强：考试页支持 3 个月窗口、官方来源与未核实标记、同学冲突/AI 核对建议及跳转课表；今日页新增校历重要节点横幅与考后录分卡片。
+• RUFREE 官方徽章全场景显示：修复冷启动/过期令牌导致官方徽章偶发不显示的问题，现已在所有展示人物的页面（侧栏头像旁、聊天列表与信息、名片卡、同学、群组、今日时间轴、约时间、通知、⌘K 搜索与自习室等）完整展示。
+• 好友备注与基础修复：Mac 端好友备注全局即时同步；修复校历 10/20/30 号显示异常与日历同步去重；接入匿名崩溃/卡顿上报。
+
+安装与升级
+
+• 支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本。
+• 2.0.3 及以上版本可以在 App 里检查更新，选“更新并重启”。更早的版本请手动安装一次。
+• 手动安装：下载 `rufreemacos2.1.3.dmg`，打开后把 RUFREE 拖进“应用程序”，替换旧版本。
+• 安装包已用 Developer ID 签名，通过了 Apple 公证并附带公证票据，没有网络也能验证。不包含桌面 WidgetKit 小组件。
+
+<details>
+<summary>Mac 历史版本</summary>
+
+#### 2.1.2 · 2026-12-03
+
+RUFREE macOS 2.1.2：待机屏幕有 8 种画面，学期回顾全新设计，消息可以撤回。
+
+**本次更新**
+- 小工具 › 待机屏幕：8 种画面可选，包括冰川日弧、下一站、谁有空、交汇、光晕时钟、水银和光绘。全屏时按 ← → 或数字键 1–8 切换，移动鼠标会出现控制栏。App 退到后台时待机画面暂停，屏幕也可以正常休眠。
+- 学期回顾：全新设计，每一页都有对应的画面。
+- 消息：自己发的消息 2 分钟内可以撤回，所有人那里都会消失。"删除"只是在你这里隐藏，别人的消息也可以删。
+- 设置 › 账号里新增"已拉黑名单"，可以随时解除拉黑；同学页的工具栏也有入口。
+- 官方账号会显示"官方"徽章。
+- 助手的回复没有保存成功时会提示你。
+
+**安装与升级**
+- 支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本。
+- 2.0.3 及以上版本可以在 App 里检查更新，选"更新并重启"。更早的版本请手动安装一次。
+- 手动安装：下载 `rufreemacos2.1.2.dmg`，打开后把 RUFREE 拖进"应用程序"，替换旧版本。
+- 安装包已用 Developer ID 签名，通过了 Apple 公证并附带公证票据，没有网络也能验证。不包含桌面 WidgetKit 小组件。
+
+#### 2.1.1 · 2026-11-27
+
+RUFREE macOS 2.1.1：切换版本或更新之后，新版本马上打开。
+
+**本次更新**
+- 在稳定版和轻量版之间切换、或者更新之后，旧版本立即退出，新版本马上打开并显示在最前面。以前会先卡住几秒，新窗口有时还会被别的窗口挡住，要从 Dock 里才能找到。
+- 从 2.1.0 更新到这一版的这一次，仍可能先等几秒；之后的切换和更新就不会了。
+
+**安装与升级**
+- 支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本。
+- 2.0.3 及以上可在 App 中检查更新，选择“更新并重启”。更早的版本请手动安装一次。
+- 手动安装：下载 `rufreemacos2.1.1.dmg`，打开后将 RUFREE 拖入“应用程序”并替换旧版本。
+- 安装包已由 Developer ID 签名、通过 Apple 公证并盖章，可离线验证。不包含桌面 WidgetKit 小组件。
+
+#### 2.1.0 · 2026-11-27
+
+RUFREE macOS 2.1.0：新增 RUFREE 轻量版，在应用菜单里就能切换。
+
+**本次更新**
+- 新增「RUFREE 轻量版」：照着微信电脑版的轻量感重新做的一版，窗口更小巧、界面更简洁，还带全局快捷键和微信式截图。在左上角 RUFREE 菜单选「切换到轻量版…」，确认后会原地替换并重新打开；之后随时可以从同一个菜单切回稳定版。两个版本共用设置、登录状态和缓存，切换不用重新登录。
+- 稳定版的界面和用法不变。
+- 设置里新增「账号安全」和「存储与缓存」，⌘K 也能直接搜到。
+- 包含 2.0.9 之后的多项修复和性能改进。
+
+**安装与升级**
+- 支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本。
+- 2.0.3 及以上可在 App 中检查更新，选择“更新并重启”。更早的版本请手动安装一次。
+- 手动安装：下载 `rufreemacos2.1.0.dmg`，打开后将 RUFREE 拖入“应用程序”并替换旧版本。
+- 安装包已由 Developer ID 签名、通过 Apple 公证并盖章，可离线验证。不包含桌面 WidgetKit 小组件。
+
+#### 2.0.9 · 2026-11-19
+
+RUFREE macOS 2.0.9：RUFREE 码重新设计——原生绘制，更大、更干净，从扫码到进入应用一气呵成。
+
+**本次更新**
+- RUFREE 码改为原生绘制：每张码都有自己的随机配色，开场时粒子沿螺旋展开成图标；手机扫到后码收成转动的圆环，允许后写出绿色对勾，在黑色里登录，进入应用时黑色慢慢褪去。
+- 登录页只保留三个图标。RUFREE 码窗口更大（码最大 450 点），整页只有码；右下角的 i 里是启用步骤，旁边的图标可以换成普通二维码。第一次使用会显示一次简短教程。
+- 已登录时，侧边栏的二维码页打开就是 RUFREE 码，不再有生成过场。没登录的手机扫了之后，码收成圆环，下面直接选「允许登录」或「拒绝」，设备和网络地址一直显示；结果用码自己的绿色对勾或红色的叉表示。
+- 用 iPhone 扫码时，新版 iPhone app 有整页相机、更清楚的确认和跟着动画的震动；旧版 iPhone app 也能扫。
+
+**安装与升级**
+- 支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本。
+- 2.0.3 及以上可在 App 中检查更新，选择“更新并重启”。更早的版本请手动安装一次。
+- 手动安装：下载 `rufreemacos2.0.9.dmg`，打开后将 RUFREE 拖入“应用程序”并替换旧版本。
+- 安装包已由 Developer ID 签名、通过 Apple 公证并盖章，可离线验证。不包含桌面 WidgetKit 小组件。
+
+#### 2.0.7 · 2026-11-18
+
+RUFREE macOS 2.0.7：全新的“RUFREE 码”登录动画，课程页面与 GPA 估算，校历页重做。
+
+**本次更新**
+- 登录页新增“RUFREE 码”：Mac 的登录码是一个流动的粒子码，用已登录的手机扫描即可登录；整个登录过程是一页连续的动画，进入应用时黑色淡出。
+- 课程：每门课有了独立页面，课程列表、工具页入口、图书馆卡片快捷方式一应俱全，并新增本学期 GPA 估算和成绩模拟；考试结束后今天页会问你成绩是否已出，可直接填分数。
+- 成绩计划支持重复考核拆成多行、“M 次取最好 N 次”和必须通过的规则。
+- 校历页重做：顶部大图、月份总览和可折叠的月份列表。
+- 导出和订阅的日历：全天事项在苹果日历里显示在“全天”行，并带上来源与 By RUFREE.APP 标记。
+- 课表识别更稳定，识别时状态栏不再改变弹窗大小。
+
+**安装与升级**
+- 支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本。
+- 2.0.3 及以上可在 App 中检查更新，选择“更新并重启”。更早的版本请手动安装一次。
+- 手动安装：下载 `rufreemacos2.0.7.dmg`，打开后将 RUFREE 拖入“应用程序”并替换旧版本。
+- 安装包已由 Developer ID 签名、通过 Apple 公证并盖章，可离线验证。不包含桌面 WidgetKit 小组件。
+
+[查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
+
+</details>
+
+### Windows 0.2.0 · 2026-12-02
+
+**RUFREE Lite for Windows 0.2.0**
+
+- Windows 客户端更新为轻量版，包含课表、消息和独立聊天窗口。
+- 支持系统托盘、聊天通知、全局快捷键和多屏截图。截图工具支持标注、钉图、取字和长截图。
+- 截图翻译可在设置中选择服务，并填写自己的密钥或服务地址。
+- 安装版支持从 0.1.4 更新，免安装版可直接运行。本次在 Windows 11 x64 上验收。
+
+安装请选择 `RUFREE-Setup-0.2.0.exe`。免安装请选择 `RUFREE-0.2.0-portable.exe`。
+
+<details>
+<summary>Windows 历史版本</summary>
+
+#### 0.1.4 · 2026-10-12
+
+RUFREE Windows 测试版 0.1.4。源代码提交：`f7aa3f3431c8f0c1acbc8e865dc82b0cc31e8d64`（`main`）。
+
+**下载**
+- `RUFREE-Setup-0.1.4.exe`：图形化安装程序（Windows 10 / 11，64 位）。
+
+**这一版的变化**
+- 自动更新：安装版 RUFREE 启动时会检查新版本（最多每 12 小时一次），也可以在「设置 → 更新」里手动检查。有新版本时可以直接下载（显示进度，可以取消），下载完自动安装并重新打开 RUFREE，快捷方式和开机启动设置保持不变。免安装版会打开下载页面。
+- 0.1.3 和更早的版本没有更新检查，需要手动安装一次 0.1.4；以后的版本就会自动提示更新。
+- 包含 0.1.3 的全部改动：统一服务器 `web.rufree.app`、侧边栏 RUFREE 品牌区、网页风格的课表（#98）。
+
+使用和网站、iPhone、Mac、Android 相同的账号和服务器。
+
+文件没有代码签名，第一次运行时 Windows SmartScreen 可能提示「未知发布者」，点「更多信息 → 仍要运行」即可。
+
+#### 0.1.3 · 2026-10-12
+
+RUFREE Windows 测试版 0.1.3。源代码提交：`798c7b4a318e9b4de4371ff6564a4dd87f1fc33f`。
+
+**下载**
+- `RUFREE-Setup-0.1.3.exe`：图形化安装程序（Windows 10 / 11，64 位）。
+
+**这一版的变化**
+- 服务器换到 RUFREE 统一服务器 `web.rufree.app`（rufree.app），和 iPhone、Mac、Android 一致。以前登录 app.rufree.de 的会话会自动迁移；以前用 rufree.ca 登录的需要重新登录一次。
+- 侧边栏顶部显示 RUFREE 图标、名字和「校园共享课表」（#98）。
+- 课表参考网页版重新排版（#98）：「我的一周 / 共享周」、日期范围标题、「第 N 周」和「EDT · 夏令时」标签、最后同步时间；中文下日期下面显示农历和节日；对照好友时，课程块里显示一起上课的人的头像。
+
+使用和网站、iPhone、Mac、Android 相同的账号和服务器。
+
+文件没有代码签名，第一次运行时 Windows SmartScreen 可能提示「未知发布者」，点「更多信息 → 仍要运行」即可。
+
+#### 0.1.2 · 2026-10-10
+
+RUFREE Windows 测试版 0.1.2。源代码提交：`62fbd1b92e0cd5c15ad88de9ee3187d4a4745802`。
+
+**下载**
+- `RUFREE-Setup-0.1.2.exe`：图形化安装程序（Windows 10 / 11，64 位）。
+
+**这一版的变化**
+- 全新的图形化安装程序：打开后先选择语言（简体中文 / English），勾选「阅读并同意 软件许可协议」后点「立即安装」；「自定义选项」里可以改安装位置、桌面快捷方式、开机自动启动、装完后运行。只安装给当前用户，不需要管理员权限。同样风格的卸载程序可以选择是否一并删除本机数据。
+- 圆角应用图标（exe、窗口、任务栏、托盘）。
+- 设置 › 外观 › 显示大小：小 / 中 / 大，也可以用 Ctrl+= / Ctrl+- / Ctrl+0 切换。
+- RUFREE 第一次启动时使用安装时选择的语言。
+- 如果装过 0.1.0，新安装程序会先自动卸载旧版。
+
+使用和网站、iPhone、Mac、Android 相同的账号和服务器（默认 rufree.ca；可在设置里改成 rufree.de 或自定义服务器）。
+
+文件没有代码签名，第一次运行时 Windows SmartScreen 可能提示「未知发布者」，点「更多信息 → 仍要运行」即可。
+
+#### 0.1.0 · 2026-10-09
+
+Test build of RUFREE for Windows. Source build commit: `3e3a33046004f4a0176ae5855ed499990f95620b`.
+
+**Downloads**
+- `RUFREE-Setup-0.1.0.exe`: installer, with Start menu and desktop shortcuts.
+- `RUFREE-0.1.0-portable.exe`: runs without installing.
+
+The files are not code-signed. On first launch, Windows SmartScreen may say "unknown publisher"; choose **More info → Run anyway**.
+
+Signs in with the same account and server as the website and the Mac/iPhone apps (rufree.ca by default; rufree.de or a custom server in Settings).
+
+[查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
+
+</details>
+
+## 🗒️ 整体更新日志 · Changelog
+
+更新日志版本 · Changelog version: **0.2.1**
 
 机器可读记录 · Machine-readable feed: [updates.json](updates.json)
 
-## 0.2.1 · 2026-12-06
+### 0.2.1 · 2026-12-06
 
-### 课程主页、成绩计算、勋章墙与全平台客户端升级
+#### 课程主页、成绩计算、勋章墙与全平台客户端升级
 
 - 课程主页与成绩计算器：每门课现已拥有独立主页，集中展示成绩、日期、大纲与课程通知，支持本学期 GPA 估算与成绩模拟；成绩计划支持重复考核拆分、M 次取最好 N 次和单项及格线，并提供一键满分与输入提示；考后今日页会引导录分，课程页新增课程评价。
 - 官方期末考试与信息核实：接入 UTM 教务处官方期末考试安排，重设计网页端考试日历，并与个人编辑和课程公告按来源优先级统一整合；尚未核实的考试时间、教室和作业日期会显示问号提示；支持隐藏好友可见的考场信息，并可忽略误提取的大纲日期。
@@ -33,7 +305,7 @@ Reviewed public updates only; this is not a live deployment status.
 - Android 1.4.4 体验打磨：新增通知栏直接回复与标为已读、单设备推送开关与分类通知渠道、点击推送直达详情、聊天拍照与草稿保存、会话置顶与滑动手势、无边框图片消息、同课同学与设置页重做，并缩小安装包体积约三分之一且加快冷启动。
 - 隐私、安全与稳定性：新增聊天拉黑用户与不当内容举报，Apple 客户端支持自助删除账号；网页端退出登录仅结束当前浏览器会话；更新隐私政策与使用条款以说明活跃记录、AI 处理与不当内容规范，接入匿名崩溃与错误上报，并压缩界面图标以加快首屏加载。
 
-### Course pages, grade calculator, badge wall and multi-platform client upgrades
+#### Course pages, grade calculator, badge wall and multi-platform client upgrades
 
 - Course pages and grade calculator: Each course now has its own page uniting grades, dates, syllabi and notices, with term GPA estimates and grade simulation. Plans support split assessments, best N of M and must-pass rules, one-tap full marks and score hints. Today follows up after exams to record marks, and courses support ratings.
 - Official finals and verification marks: Official UTM Registrar final exam schedules now join personal edits and course notices in a redesigned web exam calendar with clear source priority. Unverified exam times, rooms and coursework dates show a question-mark hint. You can hide your exam room from friends and ignore wrongly extracted dates.
@@ -52,9 +324,9 @@ Reviewed public updates only; this is not a live deployment status.
 - Android 1.4.4 polish: Added inline notification replies and mark-as-read, per-device push switches and notification channels, tapping pushes to open details, in-chat camera and message drafts, pinned chats and swipe gestures, borderless photo messages, redesigned classmates and settings screens, plus a smaller APK and faster cold start.
 - Privacy, safety and reliability: Block users or report objectionable messages, and delete your account directly from the Apple apps. Web sign-out now ends only the current browser session. Privacy and terms notices cover basic activity records, AI processing and abuse rules, anonymous crash and error reporting aid fixes, and lighter logos speed up loads.
 
-## 0.2.0 · 2026-11-13
+### 0.2.0 · 2026-11-13
 
-### 自习室、考试提醒与日历新卡片
+#### 自习室、考试提醒与日历新卡片
 
 - 自习室：可以创建或加入自习室，实时看到谁在一起学习；房间里有聊天、计时和自习报告，并带 AI 点评。「我的自习足迹」汇总你的累计时长和里程碑。
 - 自习室音乐与迷你窗口：房间支持点歌歌单，可以从 Spotify 或 Apple Music 导入歌曲，歌词逐句同步；媒体键可直接控制，还有画中画迷你窗口，切到别的页面也能继续看房间。
@@ -72,7 +344,7 @@ Reviewed public updates only; this is not a live deployment status.
 - Android 通知：Android 现在可以通过系统推送接收全部类型的通知，不再只有聊天消息。
 - 隐私说明：隐私说明新增了聊天内容、管理员访问记录和 AI 内容审核的披露。
 
-### Study rooms, exam alerts and new calendar cards
+#### Study rooms, exam alerts and new calendar cards
 
 - Study rooms: Create or join a study room and see who is studying with you in real time. Rooms have chat, a timer and study reports with AI review, and My study trail shows your totals and milestones.
 - Room music and mini window: Rooms have song playlists, imports from Spotify or Apple Music and synced lyrics. Media keys control playback, and a picture-in-picture mini window keeps the room visible while you work elsewhere.
@@ -90,9 +362,9 @@ Reviewed public updates only; this is not a live deployment status.
 - Android notifications: Android now receives every kind of system notification, not just chat messages.
 - Privacy notice: The privacy notice now discloses chat content, audited administrator access and AI content moderation.
 
-## 0.1.3-beta38 · 2026-10-31
+### 0.1.3-beta38 · 2026-10-31
 
-### Android 消息与贴纸更新汇总
+#### Android 消息与贴纸更新汇总
 
 - Android 消息：新增私聊、群聊和课程房，支持未读数、搜索、回复、编辑、删除，以及图片和文件。
 - 后台通知：Android 在后台也能接收聊天系统通知，点击后打开对应会话；支持单个会话静音。
@@ -102,7 +374,7 @@ Reviewed public updates only; this is not a live deployment status.
 - 贴纸面板：新增贴纸包图标导航，点击即可跳转；贴纸消息的时间显示更清楚。
 - 贴纸性能：贴纸接近屏幕时才加载、可见时才播放；面板优先显示缓存，改善大量动图时的打开与滚动体验。
 
-### Android Messages and sticker updates
+#### Android Messages and sticker updates
 
 - Android Messages: Direct chats, groups and course rooms now support unread counts, search, replies, editing, deletion, photos and files.
 - Background notifications: Android receives chat system notifications in the background. Tap to open the conversation, with per-chat mute controls.
@@ -112,9 +384,9 @@ Reviewed public updates only; this is not a live deployment status.
 - Sticker picker: Pack icons let you jump between packs, and sticker message timestamps are easier to read.
 - Sticker performance: Stickers load near the screen and play while visible. The picker opens from its cache for smoother loading and scrolling with many animations.
 
-## 0.1.3-beta37 · 2026-10-16
+### 0.1.3-beta37 · 2026-10-16
 
-### 日历改版、壁纸与今日简报
+#### 日历改版、壁纸与今日简报
 
 - 日历改版：网页版日历的顶部和工具栏重新设计，手机上更紧凑；全天事件单独一行显示，不再让你整天显示忙碌。
 - 壁纸：日历和今日页可以设置壁纸，可以选 Glacier 预设，也可以用自己的照片，背景清晰度可以调节，多台设备之间同步。
@@ -136,7 +408,7 @@ Reviewed public updates only; this is not a live deployment status.
 - 服务状态：新增公开的服务状态页，可以查看 RUFREE 当前是否正常运行。
 - 修复：首页标题加载后跳动、窄屏下日历按钮被遮挡、输入框被键盘挡住、纯文字大纲无法删除，以及 Mac 上 Tab 键无法在登录框之间切换的问题都已修好。
 
-### A new calendar, wallpapers and a rebuilt Today brief
+#### A new calendar, wallpapers and a rebuilt Today brief
 
 - Calendar redesign: The web calendar header and toolbar are redesigned and more compact on phones. All-day events have their own row and no longer mark you busy all day.
 - Wallpapers: The calendar and Today pages can use a Glacier preset or your own photo, with adjustable background sharpness. They sync across your devices.
@@ -158,9 +430,9 @@ Reviewed public updates only; this is not a live deployment status.
 - Service status: A public status page shows whether RUFREE is running normally.
 - Fixes: The home title no longer jumps after loading, calendar buttons stay visible on narrow screens, inputs are no longer covered by the keyboard, text-only syllabi can be deleted, and Tab moves between sign-in fields on Mac.
 
-## 0.1.3-beta36 · 2026-10-11
+### 0.1.3-beta36 · 2026-10-11
 
-### 新网址、全新登录与团队页面
+#### 新网址、全新登录与团队页面
 
 - 新网址：官网和网页版搬到了新的网址，旧地址打开时会自动跳过去，账号和数据都不变。
 - 全新登录页：密码登录、验证码登录、找回密码和注册共用同一组输入框，切换时不用重新填写。验证码改成一格一位，输入时有动画，输错会提示并清空，输对自动登录。
@@ -175,7 +447,7 @@ Reviewed public updates only; this is not a live deployment status.
 - 头像显示：换新网址后头像无法显示的问题已经修好。
 - 第三方登录和桌面快捷方式：素颜第三方登录和已安装的网页快捷方式会跳到错误地址的问题已经修好。
 
-### A new address, a new sign-in, and the team page
+#### A new address, a new sign-in, and the team page
 
 - New address: The website and web app moved to a new address. Old addresses forward to the new one; your account and data stay the same.
 - A new sign-in page: Password, email code, password reset and sign-up share one set of fields, so switching keeps what you typed. Codes go into one box per digit with a small animation; a wrong code shakes and clears, a right one signs you in.
@@ -190,9 +462,9 @@ Reviewed public updates only; this is not a live deployment status.
 - Profile pictures: Profile pictures that stopped showing after the address change are back.
 - Third-party sign-in and installed shortcuts: Suyan third-party sign-in and installed web shortcuts no longer jump to a wrong address.
 
-## 0.1.3-beta35 · 2026-10-11
+### 0.1.3-beta35 · 2026-10-11
 
-### 通知详情、全新邮件与日历定位
+#### 通知详情、全新邮件与日历定位
 
 - 通知详情：每条通知都能打开详情页，显示发送者、时间、完整内容、课程、时间和地点，以及下一步可以做什么。
 - 跳到日历里的那节课：考试、截止和上课提醒都可以「在日历中查看」，日历会打开那一周并高亮那节课。
@@ -203,7 +475,7 @@ Reviewed public updates only; this is not a live deployment status.
 - 小窗口下的日历顶部：周标题保持一行显示，空间不够时按钮会收成图标。
 - 英文上课提醒：下节课、出发、一起上课和换楼提醒补上了英文文案。
 
-### Notification details, new emails, jump to the class
+#### Notification details, new emails, jump to the class
 
 - Notification details: Every notification opens to a page with who sent it, when, the full message, the course, time and place, and the next step.
 - Jump to the class: Exam, deadline and class reminders have Show in calendar: the calendar opens that week and highlights the class.
@@ -214,9 +486,9 @@ Reviewed public updates only; this is not a live deployment status.
 - Calendar header on smaller windows: The week title stays on one line, and the buttons fold into icons when space runs short.
 - English class reminders: Next class, time to leave, shared class and tight transfer reminders now have English text.
 
-## 0.1.3-beta34 · 2026-10-10
+### 0.1.3-beta34 · 2026-10-10
 
-### .de 与 .ca 合并，冰川界面上线
+#### .de 与 .ca 合并，冰川界面上线
 
 - .de 与 .ca 合并：两边的账号、课表、好友、群组和通知合并到同一套服务。两边都注册过的同一邮箱保留 .de 账号，并补上在 .ca 新增的内容。合并后需要重新登录一次；开启过设备推送的用户，请在设置中重新开启。
 - 冰川界面：全新的玻璃质感界面成为默认，仍可在「设置 › 界面风格」切回经典。
@@ -227,7 +499,7 @@ Reviewed public updates only; this is not a live deployment status.
 - 在 App 中更换头像：无论 App 连接哪个服务器地址，都可以正常更换头像。
 - 外观选择被重置：选择经典界面或猫猫 Logo 后，刷新不会再被改回默认。
 
-### One RUFREE: .de and .ca merged, Glacier arrives
+#### One RUFREE: .de and .ca merged, Glacier arrives
 
 - .de and .ca merged: Accounts, schedules, friends, groups and notifications from both sides are in one service. Where the same email was used on both, the .de account is kept and what was added on .ca is brought over. Sign in once more; if you had device notifications on, turn them on again in Settings.
 - Glacier interface: A new glass interface is the default. Classic stays available under Settings › Interface style.
@@ -238,38 +510,38 @@ Reviewed public updates only; this is not a live deployment status.
 - Changing avatars from the app: Avatar changes from the apps work on every server address.
 - Saved appearance choices: Classic interface and Neko logo choices no longer revert to the default after a reload.
 
-## 0.1.3-beta23 · 2026-09-29
+### 0.1.3-beta23 · 2026-09-29
 
-### 课程资料直达 Assistant
+#### 课程资料直达 Assistant
 
 - 课程资料入口可直接开始大纲分析，同时保留先选课程再上传和文档审核的操作。
 - 上传的课程资料可以继续在 Assistant 中讨论，无需重复上传。
 
-### Materials opens in Assistant
+#### Materials opens in Assistant
 
 - Start syllabus analysis directly from Materials, with course-first upload and document review still available.
 - Continue discussing uploaded course materials in Assistant without uploading them again.
 
-## 0.1.3-beta22 · 2026-09-28
+### 0.1.3-beta22 · 2026-09-28
 
-### 移动端顶栏与导航反馈改进
+#### 移动端顶栏与导航反馈改进
 
 - 窄屏日历控件可以自动换行，避免按钮被裁切。
 - 切换页面时显示渐进加载提示，并在目标页面准备完成后结束。
 
-### Mobile header and navigation improvements
+#### Mobile header and navigation improvements
 
 - Calendar controls wrap on narrow screens so buttons remain visible.
 - Page navigation shows loading progress until the destination is ready.
 
-## 0.1.3-beta21 · 2026-09-28
+### 0.1.3-beta21 · 2026-09-28
 
-### 为课表留出更多空间
+#### 为课表留出更多空间
 
 - 周视图概览和移动端好友状态默认收起，需要时可展开。
 - 日期标题更紧凑，让同一屏可以显示更多课表内容。
 
-### More room for the calendar
+#### More room for the calendar
 
 - The week overview and mobile friend status start collapsed and can be expanded when needed.
 - Compact date headings leave more room for the timetable.
