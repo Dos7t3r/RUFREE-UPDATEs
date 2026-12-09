@@ -278,6 +278,12 @@ Signs in with the same account and server as the website and the Mac/iPhone apps
 
 </details>
 
+## 🔓 学校连接的代码已公开 · School connect is open source
+
+「连接学校」（浏览器插件和 Android 里的同名功能）读什么、传到哪里，代码都是公开的，你可以自己检查：[RUFREE-Connector](https://github.com/Dos7t3r/RUFREE-Connector) · [怎么验证](https://docs.rufree.app/verify/)。
+
+The code of the "connect school" feature (the browser extension and the Android part) is public, so you can check what it reads and what it sends: [RUFREE-Connector](https://github.com/Dos7t3r/RUFREE-Connector) · [how to check](https://docs.rufree.app/verify/).
+
 ## 🗒️ 整体更新日志 · Changelog
 
 更新日志版本 · Changelog version: **0.2.1**
