@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.7.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.7.4/RUFREE-Android-1.7.4.apk)** |
+| **Android** | 1.7.5 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.7.5/RUFREE-Android-1.7.5.apk)** |
 | **Mac** | 2.1.3 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.3/rufreemacos-installer2.1.3.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,22 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.7.4 · 2026-12-08
+### Android 1.7.5 · 2026-12-09
+
+**新增**
+- 连接学校：新增“活动记录”，可查看这个功能在本机实际读了哪些页面、传了什么（只记路径、数量和大小，只存在手机上，可清空）；设置页有指向公开源代码和检查方法的链接。
+- 连接学校：断开后显示“正在清除 → 已清除”，并清掉本机保存的学校登录状态和同步记录。
+- 学分制课程支持 Credit / No Credit。
+- 其他校区（如 UTSC）学期里的课表在可用时间、提醒、列表和上传里正常使用。
+- “RUFREE Demo”：用虚构数据、不联网体验应用。
+
+**修复**
+- 点开通知后未读红点清掉；请求失败时恢复。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.7.4 · 2026-12-08
 
 **新增**
 - “合作应用”：查看和我们合作的网站，在应用内用手机浏览器打开。
@@ -34,9 +49,6 @@ Reviewed public updates only; this is not a live deployment status.
 **修复**
 - 在手机上保存资料不再清掉已填的生日。以前被清掉的需要重新填一次。
 - 关掉手机日历同步后，之前写进去的日程会一起移除。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.7.3 · 2026-12-08
 
@@ -78,12 +90,6 @@ Reviewed public updates only; this is not a live deployment status.
 
 **修复**
 - 群聊设置页拉满时头像不再顶进状态栏。
-
-#### 1.6.1 · 2026-12-07
-
-**新增**
-- 群聊设置页重做：右上角直接打开整页设置，搜索、置顶、静音一目了然，通知可分级、可暂停，成员和照片更好看
-- 从 Quercus 作业列表导入的截止时间会注明来源（未核实），日期不对可以忽略；可单独设置它的推送和邮件
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
