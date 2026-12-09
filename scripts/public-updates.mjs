@@ -100,9 +100,15 @@ function clientSections(releases) {
   }
   return lines;
 }
+// The school-connect code is public (docs/architecture/school-connect.md): say so where users look for updates.
+function openSource() {
+  return ['## 🔓 学校连接的代码已公开 · School connect is open source', '',
+    '「连接学校」（浏览器插件和 Android 里的同名功能）读什么、传到哪里，代码都是公开的，你可以自己检查：[RUFREE-Connector](https://github.com/Dos7t3r/RUFREE-Connector) · [怎么验证](https://docs.rufree.app/verify/)。', '',
+    'The code of the "connect school" feature (the browser extension and the Android part) is public, so you can check what it reads and what it sends: [RUFREE-Connector](https://github.com/Dos7t3r/RUFREE-Connector) · [how to check](https://docs.rufree.app/verify/).', ''];
+}
 export function render(input, clientReleases) {
   const data = validate(input);
-  const lines = ['# RUFREE 更新动态 · Updates', '', 'RUFREE 面向用户的公开版本说明。', '', 'Public, user-facing release notes for RUFREE.', '', '仅展示已审核的公开更新；不代表线上部署状态。', '', 'Reviewed public updates only; this is not a live deployment status.', '', ...(clientReleases === undefined ? [] : clientSections(clientReleases)), '## 🗒️ 整体更新日志 · Changelog', '', '更新日志版本 · Changelog version: **' + data.releases[0].version + '**', '', '机器可读记录 · Machine-readable feed: [updates.json](updates.json)', ''];
+  const lines = ['# RUFREE 更新动态 · Updates', '', 'RUFREE 面向用户的公开版本说明。', '', 'Public, user-facing release notes for RUFREE.', '', '仅展示已审核的公开更新；不代表线上部署状态。', '', 'Reviewed public updates only; this is not a live deployment status.', '', ...(clientReleases === undefined ? [] : [...clientSections(clientReleases), ...openSource()]), '## 🗒️ 整体更新日志 · Changelog', '', '更新日志版本 · Changelog version: **' + data.releases[0].version + '**', '', '机器可读记录 · Machine-readable feed: [updates.json](updates.json)', ''];
   for (const release of data.releases) {
     lines.push(`### ${release.version} · ${release.date}`, '', `#### ${escapeMarkdown(release.title.zh)}`, '');
     for (const change of release.changes) lines.push(`- ${escapeMarkdown(change.zh)}`);
