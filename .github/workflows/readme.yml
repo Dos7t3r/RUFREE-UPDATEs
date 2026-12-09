@@ -1,0 +1,43 @@
+name: README
+
+# Rebuilds README.md from updates.json (the reviewed changelog) and this repository's releases.
+on:
+  release:
+    types: [published, edited, deleted, released, unpublished]
+  push:
+    branches: [main]
+    paths: [updates.json, scripts/**, .github/workflows/readme.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # A release event checks out the tag; the page always belongs to the newest main.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/releases.json"
+          node scripts/public-updates.mjs updates.json "$RUNNER_TEMP/out" "$RUNNER_TEMP/releases.json"
+          cp "$RUNNER_TEMP/out/README.md" README.md
+      - name: Commit if changed
+        run: |
+          git add README.md
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'docs: rebuild README'
+          git push origin HEAD:main
