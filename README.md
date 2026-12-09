@@ -13,7 +13,7 @@ Reviewed public updates only; this is not a live deployment status.
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
 | **Android** | 1.7.5 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.7.5/RUFREE-Android-1.7.5.apk)** |
-| **Mac** | 2.1.3 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.3/rufreemacos-installer2.1.3.dmg)** |
+| **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-v2.1.4/rufreemacos2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
 
@@ -95,7 +95,27 @@ Reviewed public updates only; this is not a live deployment status.
 
 </details>
 
-### Mac 2.1.3 · 2026-12-06
+### Mac 2.1.4 · 2026-12-09
+
+RUFREE macOS 2.1.4：聊天与通知未读红点点击即刻消失，修复菜单栏幽灵悬停浮窗问题。
+
+本次更新
+
+• 聊天未读红点即时消除：打开未读会话或点“全部标为已读”后，会话红点、未读计数与 Dock 角标会立即清除，不再等待服务器响应；网络失败时自动恢复。
+• 通知收件箱即时已读：单条、分类及“全部标为已读”均改为点击即刻清除未读状态，请求失败时自动回滚，避免误清。
+• 菜单栏图标修复：移除后台菜单栏图标的系统 tooltip，修复菜单栏定时刷新时偶发在屏幕中间残留下一节课倒计时浮窗的问题。
+
+安装与升级
+
+• 支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本。
+• 2.0.3 及以上版本可以在 App 里检查更新，选“更新并重启”。更早的版本请手动安装一次。
+• 手动安装：下载 `rufreemacos2.1.4.dmg`，打开后把 RUFREE 拖进“应用程序”，替换旧版本。
+• 安装包已用 Developer ID 签名，通过了 Apple 公证并附带公证票据，没有网络也能验证。不包含桌面 WidgetKit 小组件。
+
+<details>
+<summary>Mac 历史版本</summary>
+
+#### 2.1.3 · 2026-12-06
 
 RUFREE macOS 2.1.3：新增默认开启的开机自启、新版成绩计算器、自习室、徽章墙，并完善「RUFREE 官方」全场景展示。
 
@@ -114,9 +134,6 @@ RUFREE macOS 2.1.3：新增默认开启的开机自启、新版成绩计算器�
 • 2.0.3 及以上版本可以在 App 里检查更新，选“更新并重启”。更早的版本请手动安装一次。
 • 手动安装：下载 `rufreemacos2.1.3.dmg`，打开后把 RUFREE 拖进“应用程序”，替换旧版本。
 • 安装包已用 Developer ID 签名，通过了 Apple 公证并附带公证票据，没有网络也能验证。不包含桌面 WidgetKit 小组件。
-
-<details>
-<summary>Mac 历史版本</summary>
 
 #### 2.1.2 · 2026-12-03
 
@@ -180,24 +197,6 @@ RUFREE macOS 2.0.9：RUFREE 码重新设计——原生绘制，更大、更干�
 - 支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本。
 - 2.0.3 及以上可在 App 中检查更新，选择“更新并重启”。更早的版本请手动安装一次。
 - 手动安装：下载 `rufreemacos2.0.9.dmg`，打开后将 RUFREE 拖入“应用程序”并替换旧版本。
-- 安装包已由 Developer ID 签名、通过 Apple 公证并盖章，可离线验证。不包含桌面 WidgetKit 小组件。
-
-#### 2.0.7 · 2026-11-18
-
-RUFREE macOS 2.0.7：全新的“RUFREE 码”登录动画，课程页面与 GPA 估算，校历页重做。
-
-**本次更新**
-- 登录页新增“RUFREE 码”：Mac 的登录码是一个流动的粒子码，用已登录的手机扫描即可登录；整个登录过程是一页连续的动画，进入应用时黑色淡出。
-- 课程：每门课有了独立页面，课程列表、工具页入口、图书馆卡片快捷方式一应俱全，并新增本学期 GPA 估算和成绩模拟；考试结束后今天页会问你成绩是否已出，可直接填分数。
-- 成绩计划支持重复考核拆成多行、“M 次取最好 N 次”和必须通过的规则。
-- 校历页重做：顶部大图、月份总览和可折叠的月份列表。
-- 导出和订阅的日历：全天事项在苹果日历里显示在“全天”行，并带上来源与 By RUFREE.APP 标记。
-- 课表识别更稳定，识别时状态栏不再改变弹窗大小。
-
-**安装与升级**
-- 支持 Apple Silicon 与 Intel，要求 macOS 14 或更高版本。
-- 2.0.3 及以上可在 App 中检查更新，选择“更新并重启”。更早的版本请手动安装一次。
-- 手动安装：下载 `rufreemacos2.0.7.dmg`，打开后将 RUFREE 拖入“应用程序”并替换旧版本。
 - 安装包已由 Developer ID 签名、通过 Apple 公证并盖章，可离线验证。不包含桌面 WidgetKit 小组件。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
