@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.7.5 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.7.5/RUFREE-Android-1.7.5.apk)** |
+| **Android** | 1.8.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.0/RUFREE-Android-1.8.0.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,35 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.7.5 · 2026-12-09
+### Android 1.8.0 · 2026-12-14
+
+**新增**
+
+- **新版琉璃 2.0 视觉语言**：全新通透玻璃描边、顶部光泽与层次投影，在「设置 › 主题与壁纸」支持「新版琉璃 / 经典琉璃」切换，壁纸模式同样保留琉璃质感；全站菜单、弹窗、筛选器、设置项与悬浮断网胶囊视觉统一。
+- **AI 助手全链路升级**：流式思考过程、分步工具查询（含课程号与耗时）、停止生成与自动折叠；交互提问卡片按时间轴正序排布（回复接在卡片下方）并强锁防连点重复提交；5 款等待动效默认「星云呼吸」，统一收纳于「设置 › AI 助手与记忆」。
+- **下一节课实时进度卡 & 上课自动静音**：支持实时查看下节课进度；新增「上课自动静音」（默认关闭），上课自动勿扰、下课或退出账号还原原有铃声设定，尊重课中手动调节。
+- **课表锁屏壁纸与分享海报**：多套主题生成课表锁屏壁纸与分享海报，正确处理重叠课程、过滤非课程约会，覆盖壁纸前弹窗确认。
+- **扩展中心 & 一键连接 AI**：全新扩展中心与我的扩展状态卡片，一键跳转已安装 ChatGPT / Claude 连接；支持分享 PDF 教学大纲导入课程资料、App Links、桌面长按快捷方式与系统下拉快捷磁贴。
+- **下拉刷新结果反馈与全局报错 HUD**：下拉刷新支持「正在刷新 → 绿色已刷新 / 红色失败」胶囊提示，刷新失败弹出新版琉璃提示条支持查看详情、复制诊断与重试；新增登录过期提醒与「设置 › 关于」问题反馈/隐私/条款入口。
+- **课程学科图标**：对齐网页端 47 个 UTM 学科图标（编程、数学计算器、物理原子模型、哲学天平、法医指纹等）。
+
+**改进**
+
+- 重做课表周视图与手动添加日程面板，补齐考试日顶部博士帽角标；好友拥挤提示仅在课表周视图触发。
+- 自习室支持退后台/锁屏画中画续播，横屏专注统一接入床头钟 7 款表盘。
+- 聊天长按菜单支持图片/贴纸缩略预览，大图查看器新增保存/分享/复制/缩放操作栏，修复图片加载光效截断。
+- 「我的」封面右下角悬浮展示已佩戴勋章；勋章/贴纸/小组件归入「设置 › 个性与收藏」；放大优化单排 4 个高频快捷入口。
+
+**修复**
+
+- 修复已核实考试日期错位、非标准考试名匹配及已结算 CR/NCR 课程反复追问成绩问题。
+- 修复断网横幅割裂顶部背景，升级为悬浮琉璃胶囊并保持后台恢复自动消除。
+- 修复有缓存页面下拉刷新失败无反馈及课程公告刷新静默吞错的问题。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.7.5 · 2026-12-09
 
 **新增**
 - 连接学校：新增“活动记录”，可查看这个功能在本机实际读了哪些页面、传了什么（只记路径、数量和大小，只存在手机上，可清空）；设置页有指向公开源代码和检查方法的链接。
@@ -33,9 +61,6 @@ Reviewed public updates only; this is not a live deployment status.
 
 **修复**
 - 点开通知后未读红点清掉；请求失败时恢复。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.7.4 · 2026-12-08
 
@@ -81,15 +106,6 @@ Reviewed public updates only; this is not a live deployment status.
 **修复**
 - 士嘉堡校区（UTSC，如 CSCA08H3）的课程现在能用成绩计算、任务课程代码、学校同步和课程图标。
 - 聊天设置页拉满时，头像和名字往下移，顶部不再拥挤。
-
-#### 1.7.0 · 2026-12-07
-
-**新增**
-- 一键同步学校课表：在课表版本页登录一次 ACORN 和 Quercus，课表、课程公告、作业时间、课程大纲一起带进来。上传前先给你核对；课表和现在的不一样时按学期选择保留还是替换；上传可以放到后台。密码只在学校自己的页面输入，不经过 RUFREE。
-- 非多大课程有提示：课程页顶部说明哪些功能不完整，并收起用不了的成绩、评价和 Quercus 通知。
-
-**修复**
-- 群聊设置页拉满时头像不再顶进状态栏。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
