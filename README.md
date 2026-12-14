@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.8.1 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.1/RUFREE-Android-1.8.1.apk)** |
+| **Android** | 1.8.2 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.2/RUFREE-Android-1.8.2.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,20 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.8.1 · 2026-12-14
+### Android 1.8.2 · 2026-12-14
+
+**修复**
+
+- **聊天消息长按菜单点击空白处可正常关闭**：修复 Reaction 条宽度覆盖区域吞掉空白点击的问题，现在点击气泡或菜单旁任意模糊空白处均可立即流畅关闭。
+
+**改进**
+
+- **课程设置收纳至右上角「···」**：将课程详情页的 **修读状态（正常修读 / 旁听 / Drop 退课 / LWD）** 与 **Credit / No Credit (CR/NCR)** 统一收纳进右上角 `···` 的「课程设置」弹窗，让课程详情正文更清爽；处于非正常修读或开启 CR/NCR 时在顶部头图展示紧凑徽标，点按即可快速调整。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.8.1 · 2026-12-14
 
 **新增**
 
@@ -33,9 +46,6 @@ Reviewed public updates only; this is not a live deployment status.
 
 - **Telegram / iMessage 级聊天消息长按体验**：长按消息精准锚定原气泡真实屏幕坐标，弹出时隐藏底层气泡彻底消除双气泡重影；Android 12+ 启用实时 GPU 高斯模糊背景，配高对比度磨砂 Reaction 条与操作菜单及更跟手的弹簧进出场动效。
 - **统一课程信息层与来源可信度对齐**：全面核查并收口考试与成绩追问本地计算逻辑，严格只消费服务端权威课程信息与来源标记，修复缺失核实状态误判、考场未核实提示缺失、已结算 CR/NCR 课程重复追问及同日同课多场考试标记碰撞问题。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.8.0 · 2026-12-14
 
@@ -102,16 +112,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 下一节课提醒按时到达（之前在 Android 14 及以上可能晚到一小时）。
 - 删掉的评分项不再自己回来；课程日程表不再顶替评分大纲。
 - 已归档的课程文件不再一直显示“分析中”。
-
-#### 1.7.2 · 2026-12-07
-
-**新增**
-- 支持 passkey：可以用指纹或面容直接登录，在“设置 → 安全”里添加和管理。新添加的 passkey 会按手机品牌命名（如 Xiaomi Passkey）。
-
-**修复**
-- 小米、Redmi、POCO 手机的桌面小组件不再显示几百小时的倒计时，改为显示开始或结束时间。
-- 课程公告里确认过的作业日期不再标为“未核实”。
-- 通知页的分类栏不再和上方的切换条贴在一起。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
