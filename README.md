@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.8.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.0/RUFREE-Android-1.8.0.apk)** |
+| **Android** | 1.8.1 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.1/RUFREE-Android-1.8.1.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,22 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.8.0 · 2026-12-14
+### Android 1.8.1 · 2026-12-14
+
+**新增**
+
+- **课程修读状态管理**：在「课程主页」新增修读状态切换（正常修读 / 旁听 / Drop 退课 / LWD 延迟退课），同步网页端与服务端统一课程状态；退课或 LWD 后立即更新课表缓存、下一节课实时进度卡、上课自动静音闹钟与桌面小组件，旁听/退课课程停止考后关心、成绩追问与评分邀请。
+- **应用内问题反馈直传**：在「设置 › 关于 › 问题反馈」升级为匿名直传表单，支持选择 Bug 反馈 / 功能建议 / 其他问题并附带脱敏设备与版本诊断信息，直达 RUFREE 问题收集台，配备客户端与服务端双层防刷限流。
+
+**改进**
+
+- **Telegram / iMessage 级聊天消息长按体验**：长按消息精准锚定原气泡真实屏幕坐标，弹出时隐藏底层气泡彻底消除双气泡重影；Android 12+ 启用实时 GPU 高斯模糊背景，配高对比度磨砂 Reaction 条与操作菜单及更跟手的弹簧进出场动效。
+- **统一课程信息层与来源可信度对齐**：全面核查并收口考试与成绩追问本地计算逻辑，严格只消费服务端权威课程信息与来源标记，修复缺失核实状态误判、考场未核实提示缺失、已结算 CR/NCR 课程重复追问及同日同课多场考试标记碰撞问题。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.8.0 · 2026-12-14
 
 **新增**
 
@@ -46,9 +61,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 修复已核实考试日期错位、非标准考试名匹配及已结算 CR/NCR 课程反复追问成绩问题。
 - 修复断网横幅割裂顶部背景，升级为悬浮琉璃胶囊并保持后台恢复自动消除。
 - 修复有缓存页面下拉刷新失败无反馈及课程公告刷新静默吞错的问题。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.7.5 · 2026-12-09
 
@@ -100,12 +112,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 小米、Redmi、POCO 手机的桌面小组件不再显示几百小时的倒计时，改为显示开始或结束时间。
 - 课程公告里确认过的作业日期不再标为“未核实”。
 - 通知页的分类栏不再和上方的切换条贴在一起。
-
-#### 1.7.1 · 2026-12-07
-
-**修复**
-- 士嘉堡校区（UTSC，如 CSCA08H3）的课程现在能用成绩计算、任务课程代码、学校同步和课程图标。
-- 聊天设置页拉满时，头像和名字往下移，顶部不再拥挤。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
