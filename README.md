@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.8.2 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.2/RUFREE-Android-1.8.2.apk)** |
+| **Android** | 1.8.3 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.3/RUFREE-Android-1.8.3.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,25 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.8.2 · 2026-12-14
+### Android 1.8.3 · 2026-12-15
+
+**新增与改进**
+
+- **无 Google 服务实时推送与国行机型适配**：
+  - 自动检测系统推送通道状态：在国内或无法连接 Google 推送服务时自动启用低耗电后台兜底检查，并在新用户引导、登录/切换账号以及今天页与消息页提供清晰的每日一键引导。
+  - 新增可选的 **「直连后台推送」**（参考 Telegram 低存在感保活模式，并加入前台停连、断网自动暂停、省电心跳间隔等低功耗优化），无需 Google 服务也能实时收到聊天消息与通知。
+  - 针对小米 HyperOS、华为 / 荣耀、OPPO / 一加、vivo / iQOO、红魔 / 努比亚、ROG / 天选、联想 / 摩托罗拉、魅族、国行三星等机型升级「这台手机的提醒」：新增通道状态总览、一键放行电池优化、自启动设置入口与本地测试通知，解决后台漏收或延迟收消息的问题。
+- **聊天大图全会话画廊与手势优化**：点开聊天图片可直接左右滑动切换整段会话的全部历史图片（无需先手动上滑加载更早消息），带计数与邻图预加载，并修复下滑关闭时偶发误触放大的手势冲突。
+- **日常稳定性与功耗优化**：减少后台无效刷新并优化交互响应流畅度。
+
+**修复**
+
+- **聊天消息长按菜单零闪烁与同步模糊动效**：重构长按浮层为同窗口原位交接，彻底消除触发长按瞬间气泡消失闪烁一下再出现的问题；点击空白处关闭时，背景高斯模糊与菜单退场完全同步，不再残留短暂全屏模糊。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.8.2 · 2026-12-14
 
 **修复**
 
@@ -31,9 +49,6 @@ Reviewed public updates only; this is not a live deployment status.
 **改进**
 
 - **课程设置收纳至右上角「···」**：将课程详情页的 **修读状态（正常修读 / 旁听 / Drop 退课 / LWD）** 与 **Credit / No Credit (CR/NCR)** 统一收纳进右上角 `···` 的「课程设置」弹窗，让课程详情正文更清爽；处于非正常修读或开启 CR/NCR 时在顶部头图展示紧凑徽标，点按即可快速调整。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.8.1 · 2026-12-14
 
@@ -96,22 +111,6 @@ Reviewed public updates only; this is not a live deployment status.
 **修复**
 - 在手机上保存资料不再清掉已填的生日。以前被清掉的需要重新填一次。
 - 关掉手机日历同步后，之前写进去的日程会一起移除。
-
-#### 1.7.3 · 2026-12-08
-
-**新增**
-- 多账号快捷切换：一台手机最多保留 3 个账号，长按底部“我的”或在“我的”页点“切换账号”即可切换，带新的切换动画。只接收当前账号的通知。
-- 手机日历同步可以分别选择写入内容：课程与自建日程、考试与测验、作业截止、其他重要截止、学校校历。全天事项不再提醒。
-
-**改进**
-- 约时间页重新设计：点头像选人，活动、时间和时长一点即选。
-- “考试与截止”“任务”“群组”页面更清楚；课程页先显示缓存内容，打开更快。
-
-**修复**
-- 换账号后两个人的课表不再混在手机日历里；清理日历明显变快。
-- 下一节课提醒按时到达（之前在 Android 14 及以上可能晚到一小时）。
-- 删掉的评分项不再自己回来；课程日程表不再顶替评分大纲。
-- 已归档的课程文件不再一直显示“分析中”。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
