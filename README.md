@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.8.3 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.3/RUFREE-Android-1.8.3.apk)** |
+| **Android** | 1.8.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.4/RUFREE-Android-1.8.4.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,30 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.8.3 · 2026-12-15
+### Android 1.8.4 · 2026-12-16
+
+**图书馆空位**
+
+- 在 UTM 和 UTSC 查找小组自习室。按日期、人数和时长筛选，最早有空的房间排在前面。点开房间可以查看当天的可用时段。
+- 再次打开时优先显示近期结果和更新时间，切换日期时减少重复查询。网络不稳定时仍可查看已保存的结果。
+- 选好时段后可直接前往学校预约页。学校提供房间标识时，会带入房间并定位到开始时间。请在学校页面勾选时段并确认预约。
+- 没有合适的空位时，可设置一次性捡漏提醒，也可以请助手准备条件。提醒需手动确认，找到空位后不会自动预约。
+
+**学校导入与课程资料**
+
+- 用 Android 扫描网页版的学校导入二维码，在手机上预览并确认同步。网页可分别查看课表、公告、文件和作业的导入结果。
+- 修复重修同名课程时可能带入往年资料或成绩的问题。课程资料、成绩预填和考试倒计时按所选学期匹配。
+- 首次设置时从截图或 PDF 导入课表，保留识别出的 F、S、Y 时段。资料中的日期超出学期范围时，提示核对年份。
+
+**关于、反馈与聊天**
+
+- 重新设计「关于 RUFREE」和「问题反馈」。集中查看版本、更新日志、安装包验证和隐私政策。反馈时可自行选择是否附带设备信息，默认关闭。
+- 在勋章详情中直接佩戴、取消或替换勋章。私聊中发送的贴纸和分享卡片也能看到发送与已读状态。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.8.3 · 2026-12-15
 
 **新增与改进**
 
@@ -36,9 +59,6 @@ Reviewed public updates only; this is not a live deployment status.
 **修复**
 
 - **聊天消息长按菜单零闪烁与同步模糊动效**：重构长按浮层为同窗口原位交接，彻底消除触发长按瞬间气泡消失闪烁一下再出现的问题；点击空白处关闭时，背景高斯模糊与菜单退场完全同步，不再残留短暂全屏模糊。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.8.2 · 2026-12-14
 
@@ -98,19 +118,6 @@ Reviewed public updates only; this is not a live deployment status.
 
 **修复**
 - 点开通知后未读红点清掉；请求失败时恢复。
-
-#### 1.7.4 · 2026-12-08
-
-**新增**
-- “合作应用”：查看和我们合作的网站，在应用内用手机浏览器打开。
-- “连接 ChatGPT”：按步骤连接；连上后在同一页选择它能读什么，或断开。
-- 设置里可以管理授权过的应用，绑定和解绑 Google / Apple 登录。
-- 编辑资料可以填生日、考试偏好，并显示用户名更换限制。
-- 补课日提示：显示“补周几的课”和对应课程（未核实，原课表不动）。
-
-**修复**
-- 在手机上保存资料不再清掉已填的生日。以前被清掉的需要重新填一次。
-- 关掉手机日历同步后，之前写进去的日程会一起移除。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
