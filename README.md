@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.8.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.4/RUFREE-Android-1.8.4.apk)** |
+| **Android** | 1.8.5 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.5/RUFREE-Android-1.8.5.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,40 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.8.4 · 2026-12-16
+### Android 1.8.5 · 2026-12-17
+
+**今天**
+
+- 首页先显示一张随时间变化的大卡。凌晨可以直接看到今天几点考哪门课，考场和结束时间有记录时会一并提示。
+- 考试周进度和接下来的考试收进大卡，点开看完整安排。考前清单默认收起，点开即可逐项勾选。
+
+**同步状态与离线体验**
+
+- 点「我的」右上角的云朵，查看已更新、同步中和失败的数量。点数字展开明细，查看失败原因、上次成功时间，或只重试失败项。学校导入和系统日历导出各自独立。
+- 「今天」和课表遇到短暂故障时自动重试一次，失败后保留已保存的课表并提示数据可能过期。后台分批读取，减少同时查询课表的压力。
+- 紧凑加载卡改用静态占位，页面被盖住后暂停加载动效。增强深色壁纸下的文字对比度。
+
+**课表、考试与任务**
+
+- 「看明天」打开对应日期。区分课程、考试和其他安排，未来三天自动显示考试提示，时间待定、未核实和考场来源不明时给出说明。
+- 系统日历目标不可用时停止同步并提示重新选择。小组件和日历补充未核实提示，修复跨日更新、测试数据过期及桌面入口仍停在子页面的问题。
+- 任务标明手动修改和日期冲突。新建任务沿用当前课程和筛选条件，清理已经失效的课程筛选。
+
+**图书馆空位**
+
+- 「我的」可直接打开图书馆。支持收藏房间、记住校区与人数和时长，并可用本机已保存的课表避开冲突时段。捡漏提醒仍按自己设定的时段运行。
+- 长时段显示小时和分钟。可按学校返回的时间点选择具体开始时间，原时间失效后重新确认，最终预约仍需在学校页面完成。
+- 后台预取失败后可以再次尝试。下拉刷新「今天」也会更新捡漏提醒。
+
+**聊天与设置**
+
+- 支持按置顶和私聊筛选，置顶课程群不会被学期折叠隐藏。区分搜索失败、输入不足和没有结果，会话内可筛选含附件的结果。修复部分通知误跳聊天。
+- 设置支持中英文关键词查找。反馈保留当前会话的文字草稿，诊断信息仍需主动勾选。管理员诊断移除用户名和账号 ID，增加小组件与图书馆状态。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.8.4 · 2026-12-16
 
 **图书馆空位**
 
@@ -41,9 +74,6 @@ Reviewed public updates only; this is not a live deployment status.
 
 - 重新设计「关于 RUFREE」和「问题反馈」。集中查看版本、更新日志、安装包验证和隐私政策。反馈时可自行选择是否附带设备信息，默认关闭。
 - 在勋章详情中直接佩戴、取消或替换勋章。私聊中发送的贴纸和分享卡片也能看到发送与已读状态。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.8.3 · 2026-12-15
 
@@ -106,18 +136,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 修复已核实考试日期错位、非标准考试名匹配及已结算 CR/NCR 课程反复追问成绩问题。
 - 修复断网横幅割裂顶部背景，升级为悬浮琉璃胶囊并保持后台恢复自动消除。
 - 修复有缓存页面下拉刷新失败无反馈及课程公告刷新静默吞错的问题。
-
-#### 1.7.5 · 2026-12-09
-
-**新增**
-- 连接学校：新增“活动记录”，可查看这个功能在本机实际读了哪些页面、传了什么（只记路径、数量和大小，只存在手机上，可清空）；设置页有指向公开源代码和检查方法的链接。
-- 连接学校：断开后显示“正在清除 → 已清除”，并清掉本机保存的学校登录状态和同步记录。
-- 学分制课程支持 Credit / No Credit。
-- 其他校区（如 UTSC）学期里的课表在可用时间、提醒、列表和上传里正常使用。
-- “RUFREE Demo”：用虚构数据、不联网体验应用。
-
-**修复**
-- 点开通知后未读红点清掉；请求失败时恢复。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
