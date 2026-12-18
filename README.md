@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.8.8 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.8/RUFREE-Android-1.8.8.apk)** |
+| **Android** | 1.8.9 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.9/RUFREE-Android-1.8.9.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,29 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.8.8 · 2026-12-18
+### Android 1.8.9 · 2026-12-18
+
+**个人待办可以单独设提醒**
+
+- 新建或编辑个人待办，选好截止日期后，就可以打开「截止提醒」。默认关闭，移除日期会同时关闭提醒，重复任务会沿用设置。
+- 只修改标题或标记时，会保留你在其他设备上设置的提醒。能否收到推送仍取决于通知偏好和手机权限。
+
+**今天的 UTM 校园插画**
+
+- 「今天」仍默认使用经典版。点右上角的布局按钮切换到「插画版 · Beta」，已选 UTM 的同学可以看到 MN、DV、KN 和校园小径等六幅插画，画面随时段和季节在本地变化。
+- 修复学校信息缺失时被误认成 UTM 的问题。其他校区、自定义学校和未设置学校的账号继续使用通用插画。
+
+**界面和登录体验**
+
+- 修复壁纸主题下拉菜单透出底层文字、琉璃主题菜单阴影被截断的问题。
+- 修复通知详情等底部弹窗顶部的白边，以及侧滑返回时背景露底的问题。
+- 「关于 RUFREE」页标志下方的品牌名换回品牌字体，大字号下也能完整显示。
+- 从应用打开官方扩展时，浏览器可以接续当前账号的登录流程。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.8.8 · 2026-12-18
 
 **今天和任务**
 
@@ -43,9 +65,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 页面刷新和后台同步会共用正在请求的相同数据。网络恢复时优先重试失败项，减少启动、课表、小组件和通知的重复请求。
 - 课表、考试或任务数据不完整时，保留上次完整记录。系统日历导出遇到异常数据时停止，避免误删。
 - 修复切换账号后旧请求干扰下一课通知的问题。跨零点仍在进行的课程和考试会保留通知，考后提醒按学期判断修读状态。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.8.5 · 2026-12-17
 
@@ -121,18 +140,6 @@ Reviewed public updates only; this is not a live deployment status.
 **改进**
 
 - **课程设置收纳至右上角「···」**：将课程详情页的 **修读状态（正常修读 / 旁听 / Drop 退课 / LWD）** 与 **Credit / No Credit (CR/NCR)** 统一收纳进右上角 `···` 的「课程设置」弹窗，让课程详情正文更清爽；处于非正常修读或开启 CR/NCR 时在顶部头图展示紧凑徽标，点按即可快速调整。
-
-#### 1.8.1 · 2026-12-14
-
-**新增**
-
-- **课程修读状态管理**：在「课程主页」新增修读状态切换（正常修读 / 旁听 / Drop 退课 / LWD 延迟退课），同步网页端与服务端统一课程状态；退课或 LWD 后立即更新课表缓存、下一节课实时进度卡、上课自动静音闹钟与桌面小组件，旁听/退课课程停止考后关心、成绩追问与评分邀请。
-- **应用内问题反馈直传**：在「设置 › 关于 › 问题反馈」升级为匿名直传表单，支持选择 Bug 反馈 / 功能建议 / 其他问题并附带脱敏设备与版本诊断信息，直达 RUFREE 问题收集台，配备客户端与服务端双层防刷限流。
-
-**改进**
-
-- **Telegram / iMessage 级聊天消息长按体验**：长按消息精准锚定原气泡真实屏幕坐标，弹出时隐藏底层气泡彻底消除双气泡重影；Android 12+ 启用实时 GPU 高斯模糊背景，配高对比度磨砂 Reaction 条与操作菜单及更跟手的弹簧进出场动效。
-- **统一课程信息层与来源可信度对齐**：全面核查并收口考试与成绩追问本地计算逻辑，严格只消费服务端权威课程信息与来源标记，修复缺失核实状态误判、考场未核实提示缺失、已结算 CR/NCR 课程重复追问及同日同课多场考试标记碰撞问题。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
