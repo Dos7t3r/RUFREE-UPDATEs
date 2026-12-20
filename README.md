@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.9.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.9.0/RUFREE-Android-1.9.0.apk)** |
+| **Android** | 1.9.1 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.9.1/RUFREE-Android-1.9.1.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,28 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.9.0 · 2026-12-20
+### Android 1.9.1 · 2026-12-20
+
+出门旅行或假期回家时，「今天」和课表会跟随手机时区。聊天里的语音消息也可以直接转成文字了。
+
+**时间与课表**
+
+- 切换时区后，「今天」、课表和桌面小组件按当地时间显示课程和有明确时间的考试。跨过午夜的安排会归到当地对应的日期。
+- 全天事项和生日保留原来的日期。校历和图书馆开放时间仍按学校当地时间显示。
+- 任务清单按手机时间显示和编辑有具体时刻的截止提醒。只改标题时，原提醒时间保持不变。
+- 学校同步发现课表有变化时，确认页默认选中新课表。你仍可以按学期选择「保留现在的」，已替换的课表也能在「课表版本」中切回。
+- 用截图导入课表时，可以直接保存并设为当前课表，也可以只存为备用版本。
+
+**语音与助手**
+
+- 长按自己发送或收到的语音消息，选择「转文字」，就能在消息下方阅读、复制或收起文字。
+- 在助手输入框点麦克风就能听写。识别结果先放入草稿，修改好再发送。
+- 语音识别在本机完成。聊天语音转文字需要增强听写包，可在「存储与缓存」中管理。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.9.0 · 2026-12-20
 
 这次更新加入了语音消息和本机听写。「今天」也会结合你的课程和期末安排，告诉你什么时候可以开始放假。
 
@@ -47,9 +68,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 扫码后可以再次扫描。通过浏览器唤起登录时，会更清楚地提示需要确认的账号和设备。
 - 优化了页面切换、菜单和开关的动效。打开「关于 RUFREE」，轻轻倾斜手机，看看四季校园。
 - 历史版本默认只显示正式版。需要尝鲜时，可从右上角的「⋯」菜单选择「显示 Beta 版本」。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.8.9 · 2026-12-18
 
@@ -141,21 +159,6 @@ Reviewed public updates only; this is not a live deployment status.
 
 - 重新设计「关于 RUFREE」和「问题反馈」。集中查看版本、更新日志、安装包验证和隐私政策。反馈时可自行选择是否附带设备信息，默认关闭。
 - 在勋章详情中直接佩戴、取消或替换勋章。私聊中发送的贴纸和分享卡片也能看到发送与已读状态。
-
-#### 1.8.3 · 2026-12-15
-
-**新增与改进**
-
-- **无 Google 服务实时推送与国行机型适配**：
-  - 自动检测系统推送通道状态：在国内或无法连接 Google 推送服务时自动启用低耗电后台兜底检查，并在新用户引导、登录/切换账号以及今天页与消息页提供清晰的每日一键引导。
-  - 新增可选的 **「直连后台推送」**（参考 Telegram 低存在感保活模式，并加入前台停连、断网自动暂停、省电心跳间隔等低功耗优化），无需 Google 服务也能实时收到聊天消息与通知。
-  - 针对小米 HyperOS、华为 / 荣耀、OPPO / 一加、vivo / iQOO、红魔 / 努比亚、ROG / 天选、联想 / 摩托罗拉、魅族、国行三星等机型升级「这台手机的提醒」：新增通道状态总览、一键放行电池优化、自启动设置入口与本地测试通知，解决后台漏收或延迟收消息的问题。
-- **聊天大图全会话画廊与手势优化**：点开聊天图片可直接左右滑动切换整段会话的全部历史图片（无需先手动上滑加载更早消息），带计数与邻图预加载，并修复下滑关闭时偶发误触放大的手势冲突。
-- **日常稳定性与功耗优化**：减少后台无效刷新并优化交互响应流畅度。
-
-**修复**
-
-- **聊天消息长按菜单零闪烁与同步模糊动效**：重构长按浮层为同窗口原位交接，彻底消除触发长按瞬间气泡消失闪烁一下再出现的问题；点击空白处关闭时，背景高斯模糊与菜单退场完全同步，不再残留短暂全屏模糊。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
