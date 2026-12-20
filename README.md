@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.8.9 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.8.9/RUFREE-Android-1.8.9.apk)** |
+| **Android** | 1.9.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.9.0/RUFREE-Android-1.9.0.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,36 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.8.9 · 2026-12-18
+### Android 1.9.0 · 2026-12-20
+
+这次更新加入了语音消息和本机听写。「今天」也会结合你的课程和期末安排，告诉你什么时候可以开始放假。
+
+**聊天与听写**
+
+- 按住说话，原地松手发送语音。滑到左边的「取消」松手可放弃录音。开启增强听写后，滑到右边的「转文字」松手可先编辑再发。每条语音最长 60 秒。
+- 想先听一遍，可以点「按住说话」右侧的录音按钮。试听和播放时都能拖动波形，回听某一段。
+- 刚听完的语音可以直接重播，无需再次下载。重播时仍需联网确认你可以收听。长按语音可以回复或添加表情回应。语音原声不支持转发，合并转发时仅保留提示。
+- 支持本机听写。开启增强听写后，可以中英混说，边说边看文字。支持的手机首次安装并打开应用后，会在非计费网络下静默下载约 93 MB 的语音包，下载期间可继续使用。升级保留原来的选择。可在「应用设置 → 存储与缓存」中下载、停用或删除语音包。
+- 长按组图可以单独保存一张。引用、贴纸和邀约卡片在预览中保留原样。修复了快速连点会话后返回卡住和部分气泡圆角显示异常的问题。
+
+**今天与课程**
+
+- 日期旁显示所选校区的天气，插画也会随天气变化，无需开启定位。
+- 再次打开「今天」时，先显示最近核对过的日程。下拉刷新时，插画会跟着手指放大，松手后回弹，进度圈显示刷新结果。
+- 期末期间，假期提示会优先参考你的考试安排。考后反馈可跨设备同步，提醒卡片也可以直接关闭。
+- 在课程主页按学期查看课程房。可以为每台手机分别设置私信、群聊与课程房、提及和回复的提醒。修复了连续点开通知后，重试偶尔没有反应的问题。
+
+**校园工具与设置**
+
+- 从 Piazza 通知直达帖子，也能带着帖子内容向应用内助手提问。重新打开实验室工具时，可继续使用有效的登录状态。
+- 扫码后可以再次扫描。通过浏览器唤起登录时，会更清楚地提示需要确认的账号和设备。
+- 优化了页面切换、菜单和开关的动效。打开「关于 RUFREE」，轻轻倾斜手机，看看四季校园。
+- 历史版本默认只显示正式版。需要尝鲜时，可从右上角的「⋯」菜单选择「显示 Beta 版本」。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.8.9 · 2026-12-18
 
 **个人待办可以单独设提醒**
 
@@ -40,9 +69,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 修复通知详情等底部弹窗顶部的白边，以及侧滑返回时背景露底的问题。
 - 「关于 RUFREE」页标志下方的品牌名换回品牌字体，大字号下也能完整显示。
 - 从应用打开官方扩展时，浏览器可以接续当前账号的登录流程。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.8.8 · 2026-12-18
 
@@ -130,16 +156,6 @@ Reviewed public updates only; this is not a live deployment status.
 **修复**
 
 - **聊天消息长按菜单零闪烁与同步模糊动效**：重构长按浮层为同窗口原位交接，彻底消除触发长按瞬间气泡消失闪烁一下再出现的问题；点击空白处关闭时，背景高斯模糊与菜单退场完全同步，不再残留短暂全屏模糊。
-
-#### 1.8.2 · 2026-12-14
-
-**修复**
-
-- **聊天消息长按菜单点击空白处可正常关闭**：修复 Reaction 条宽度覆盖区域吞掉空白点击的问题，现在点击气泡或菜单旁任意模糊空白处均可立即流畅关闭。
-
-**改进**
-
-- **课程设置收纳至右上角「···」**：将课程详情页的 **修读状态（正常修读 / 旁听 / Drop 退课 / LWD）** 与 **Credit / No Credit (CR/NCR)** 统一收纳进右上角 `···` 的「课程设置」弹窗，让课程详情正文更清爽；处于非正常修读或开启 CR/NCR 时在顶部头图展示紧凑徽标，点按即可快速调整。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
