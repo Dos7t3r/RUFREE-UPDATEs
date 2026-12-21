@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.9.1 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.9.1/RUFREE-Android-1.9.1.apk)** |
+| **Android** | 1.9.2 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.9.2/RUFREE-Android-1.9.2.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,18 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.9.1 · 2026-12-20
+### Android 1.9.2 · 2026-12-21
+
+在私聊、群聊和课程房里，长按收到的语音、文字或图片，点「举报」就能反馈问题。
+
+- 连续收到多张并排显示的图片时，长按其中一张，就能单独举报这张图片。
+- 提交前可以核对消息、选择举报原因，或点「取消」退出。提交失败时可以重试。
+- 举报语音时无需先播放或转文字。审核人员处理举报时可以查看相关消息和上下文，必要时复听原声。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.9.1 · 2026-12-20
 
 出门旅行或假期回家时，「今天」和课表会跟随手机时区。聊天里的语音消息也可以直接转成文字了。
 
@@ -39,9 +50,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 长按自己发送或收到的语音消息，选择「转文字」，就能在消息下方阅读、复制或收起文字。
 - 在助手输入框点麦克风就能听写。识别结果先放入草稿，修改好再发送。
 - 语音识别在本机完成。聊天语音转文字需要增强听写包，可在「存储与缓存」中管理。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.9.0 · 2026-12-20
 
@@ -139,26 +147,6 @@ Reviewed public updates only; this is not a live deployment status.
 
 - 支持按置顶和私聊筛选，置顶课程群不会被学期折叠隐藏。区分搜索失败、输入不足和没有结果，会话内可筛选含附件的结果。修复部分通知误跳聊天。
 - 设置支持中英文关键词查找。反馈保留当前会话的文字草稿，诊断信息仍需主动勾选。管理员诊断移除用户名和账号 ID，增加小组件与图书馆状态。
-
-#### 1.8.4 · 2026-12-16
-
-**图书馆空位**
-
-- 在 UTM 和 UTSC 查找小组自习室。按日期、人数和时长筛选，最早有空的房间排在前面。点开房间可以查看当天的可用时段。
-- 再次打开时优先显示近期结果和更新时间，切换日期时减少重复查询。网络不稳定时仍可查看已保存的结果。
-- 选好时段后可直接前往学校预约页。学校提供房间标识时，会带入房间并定位到开始时间。请在学校页面勾选时段并确认预约。
-- 没有合适的空位时，可设置一次性捡漏提醒，也可以请助手准备条件。提醒需手动确认，找到空位后不会自动预约。
-
-**学校导入与课程资料**
-
-- 用 Android 扫描网页版的学校导入二维码，在手机上预览并确认同步。网页可分别查看课表、公告、文件和作业的导入结果。
-- 修复重修同名课程时可能带入往年资料或成绩的问题。课程资料、成绩预填和考试倒计时按所选学期匹配。
-- 首次设置时从截图或 PDF 导入课表，保留识别出的 F、S、Y 时段。资料中的日期超出学期范围时，提示核对年份。
-
-**关于、反馈与聊天**
-
-- 重新设计「关于 RUFREE」和「问题反馈」。集中查看版本、更新日志、安装包验证和隐私政策。反馈时可自行选择是否附带设备信息，默认关闭。
-- 在勋章详情中直接佩戴、取消或替换勋章。私聊中发送的贴纸和分享卡片也能看到发送与已读状态。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
