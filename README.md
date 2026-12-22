@@ -14,7 +14,7 @@ Reviewed public updates only; this is not a live deployment status.
 | --- | --- | --- |
 | **Android** | 1.9.2 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.9.2/RUFREE-Android-1.9.2.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
-| **Windows** | 0.2.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.2.0/RUFREE-Setup-0.2.0.exe)** |
+| **Windows** | 0.3.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.3.0/RUFREE-Setup-0.3.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
 
 > 直接点上面表格里的链接即可。**不要**点页面上方绿色的 Code → Download ZIP，那里面没有 App。
@@ -260,7 +260,32 @@ RUFREE macOS 2.0.9：RUFREE 码重新设计——原生绘制，更大、更干�
 
 </details>
 
-### Windows 0.2.0 · 2026-12-02
+### Windows 0.3.0 · 2026-12-22
+
+**RUFREE Lite for Windows 0.3.0**
+
+功能补齐到和 Mac 轻量版一致，并修好了截图。
+
+**新增**
+- 学业：课程页、考试与截止、待办、课程资料、校历，以及从 ACORN 和 Quercus 同步课表与课程资料。
+- 同学：好友主页、一起选课、群组、约时间、自习室。
+- 账号：用 Windows Hello 或安全密钥登录、扫码登录、管理登录方式、删除账号。
+- 其他：助手、扩展中心、勋章、学期回顾、待机画面，以及石墨和霜蓝两套外观。
+
+**修复**
+- 截图点「完成」后，图片会正常复制到剪贴板，也能放进正在使用的聊天。
+- 长截图滚动后可以正常完成。钉在桌面的图拖动时不再变形。
+- 提取文字时，中文字之间不再多出空格。一键打码能更好地找到头像和名字，发送前仍请看一眼。
+- 「开机时启动」开关可以正常显示和关闭。断网时会有提示。
+
+截图翻译需要在设置里填写自己的服务密钥。学校同步的密码只在学校网页上输入，RUFREE 不读取。
+
+安装请选择 `RUFREE-Setup-0.3.0.exe`。免安装请选择 `RUFREE-0.3.0-portable.exe`。已经安装 0.2.0 的电脑会收到更新提示。
+
+<details>
+<summary>Windows 历史版本</summary>
+
+#### 0.2.0 · 2026-12-02
 
 **RUFREE Lite for Windows 0.2.0**
 
@@ -270,9 +295,6 @@ RUFREE macOS 2.0.9：RUFREE 码重新设计——原生绘制，更大、更干�
 - 安装版支持从 0.1.4 更新，免安装版可直接运行。本次在 Windows 11 x64 上验收。
 
 安装请选择 `RUFREE-Setup-0.2.0.exe`。免安装请选择 `RUFREE-0.2.0-portable.exe`。
-
-<details>
-<summary>Windows 历史版本</summary>
 
 #### 0.1.4 · 2026-10-12
 
