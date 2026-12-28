@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.9.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.9.4/RUFREE-Android-1.9.4.apk)** |
+| **Android** | 1.9.5 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.9.5/RUFREE-Android-1.9.5.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.3.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.3.0/RUFREE-Setup-0.3.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,32 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.9.4 · 2026-12-28
+### Android 1.9.5 · 2026-12-28
+
+从 1.9.4 到 1.9.5 的主要变化。
+
+**新功能**
+
+- 桌面小组件新增「窗景」「月色」「倒数」「学期」「谁有空」「年轮」和「小票」。在「我的」里打开小组件画廊，可以先看样式，再放到桌面。
+- 31 个节日有了各自的插画、动效和祝福。在「设置 → 外观与语言 → 节日外观」里，可以跟随线上安排、按本地日期自动切换，或关闭。
+- 助手可以查天气了。直接问会用你资料里的校区，也可以说出城市，问未来几天或某个时段的天气。
+
+**界面换新**
+
+- 「学业」分成进度、计划、课程库和成绩。常用数据提前加载，课程图标也更容易认了。
+- 校历换上插画和个人时间轴，可以挑选关注的日期，看看下次能连休几天。左右翻月时，日期会跟着滑动。
+
+**改进与修复**
+
+- 长按助手的回答就能点表情。助手有时会回个表情或接一句话。发送失败的消息可以重试。
+- 回答下方的追问推荐更少了。可以在设置里关闭，也可以直接告诉助手「帮我关掉追问推荐」。
+- 助手头像、等待、工具调用和回答末尾的小花在高刷屏上更流畅。
+- 修复了校历翻月选中日期后点「今天」可能闪退，以及深夜课程导致课表海报生成失败的问题。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.9.4 · 2026-12-28
 
 从 1.9.3 到 1.9.4 的主要变化。
 
@@ -45,9 +70,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 修复了贴纸消息的通知和快捷回复没有反馈。
 - 用 Google 或 Apple 登录现在也会记进登录记录。
 - 不是今天的时间会写明「明天」或日期。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.9.3 · 2026-12-26
 
@@ -139,25 +161,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 扫码后可以再次扫描。通过浏览器唤起登录时，会更清楚地提示需要确认的账号和设备。
 - 优化了页面切换、菜单和开关的动效。打开「关于 RUFREE」，轻轻倾斜手机，看看四季校园。
 - 历史版本默认只显示正式版。需要尝鲜时，可从右上角的「⋯」菜单选择「显示 Beta 版本」。
-
-#### 1.8.9 · 2026-12-18
-
-**个人待办可以单独设提醒**
-
-- 新建或编辑个人待办，选好截止日期后，就可以打开「截止提醒」。默认关闭，移除日期会同时关闭提醒，重复任务会沿用设置。
-- 只修改标题或标记时，会保留你在其他设备上设置的提醒。能否收到推送仍取决于通知偏好和手机权限。
-
-**今天的 UTM 校园插画**
-
-- 「今天」仍默认使用经典版。点右上角的布局按钮切换到「插画版 · Beta」，已选 UTM 的同学可以看到 MN、DV、KN 和校园小径等六幅插画，画面随时段和季节在本地变化。
-- 修复学校信息缺失时被误认成 UTM 的问题。其他校区、自定义学校和未设置学校的账号继续使用通用插画。
-
-**界面和登录体验**
-
-- 修复壁纸主题下拉菜单透出底层文字、琉璃主题菜单阴影被截断的问题。
-- 修复通知详情等底部弹窗顶部的白边，以及侧滑返回时背景露底的问题。
-- 「关于 RUFREE」页标志下方的品牌名换回品牌字体，大字号下也能完整显示。
-- 从应用打开官方扩展时，浏览器可以接续当前账号的登录流程。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
