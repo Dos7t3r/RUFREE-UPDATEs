@@ -12,7 +12,7 @@ Reviewed public updates only; this is not a live deployment status.
 
 | 设备 Device | 版本 Version | 下载 |
 | --- | --- | --- |
-| **Android** | 1.9.3 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.9.3/RUFREE-Android-1.9.3.apk)** |
+| **Android** | 1.9.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/android-v1.9.4/RUFREE-Android-1.9.4.apk)** |
 | **Mac** | 2.1.4 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/macos-installer-v2.1.4/rufreemacos-installer2.1.4.dmg)** |
 | **Windows** | 0.3.0 | **[⬇️ 点击下载 Download](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases/download/windows-v0.3.0/RUFREE-Setup-0.3.0.exe)** |
 | **iPhone / iPad** | App Store | **[⬇️ 前往 App Store](https://apps.apple.com/app/rufree/id6834476736)** |
@@ -22,7 +22,34 @@ Reviewed public updates only; this is not a live deployment status.
 
 ## 🆕 客户端最新更新
 
-### Android 1.9.3 · 2026-12-26
+### Android 1.9.4 · 2026-12-28
+
+从 1.9.3 到 1.9.4 的主要变化。
+
+**新功能**
+
+- 消息翻译：长按消息可以翻译，第一次使用前会先征得同意。
+- 自动翻译：私聊和群聊的对话设置里可以开启，对方的消息看到时才翻译，本来就是中文的不翻。两分钟内手动翻了三条也会问你要不要开启。
+- 助手在后台继续回答：中途离开也不会断，回答完成后发通知。
+
+**界面换新**
+
+- 成绩页重做：累计 GPA 和走势在最上面，往下按学期列出，分数默认盖住。以前学期里存过账号并揭晓过的成绩，换手机也能看到。
+- 助手换了一套动效：花瓣跟着搜索、思考、写回答变化，回答逐字写出，笔尖带一道渐变的光。点一下头像试试。
+- 课程规划页面之间的切换更顺。
+
+**改进与修复**
+
+- 成绩方案不会再被空白内容覆盖，离开页面时会补存；单项设了及格线的课，所需分数一并计算。
+- 修复了部分 UTM 课程推荐打不开。
+- 修复了贴纸消息的通知和快捷回复没有反馈。
+- 用 Google 或 Apple 登录现在也会记进登录记录。
+- 不是今天的时间会写明「明天」或日期。
+
+<details>
+<summary>Android 历史版本</summary>
+
+#### 1.9.3 · 2026-12-26
 
 从 1.9.2 到 1.9.3 的主要变化。
 
@@ -60,9 +87,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 移除了期末考试。（已知问题：4 月 14 日起可能复现。）
 - 修复了圣诞节还有人在看课表的问题。快去休息，1 月 11 日见。
 - 圣诞老人向你发来好友申请，想看看你哪天晚上有空。
-
-<details>
-<summary>Android 历史版本</summary>
 
 #### 1.9.2 · 2026-12-21
 
@@ -134,28 +158,6 @@ Reviewed public updates only; this is not a live deployment status.
 - 修复通知详情等底部弹窗顶部的白边，以及侧滑返回时背景露底的问题。
 - 「关于 RUFREE」页标志下方的品牌名换回品牌字体，大字号下也能完整显示。
 - 从应用打开官方扩展时，浏览器可以接续当前账号的登录流程。
-
-#### 1.8.8 · 2026-12-18
-
-**今天和任务**
-
-- 「今天」默认保留经典版。点右上角的布局按钮可以试用「插画版 · Beta」，随时切回。每个账号单独记住选择。修复插画版把全天事项延续到第二天早上的问题。
-- 任务页沿用课表的周历、时间栏和卡片样式。左右滑动可以换周，点日期查看当天的任务，也能切到「按课程」折叠分组。
-- 可以搜标题、课程、备注和子任务，按日期、状态、来源或日期冲突等条件组合筛选。
-- 底部可以快速添加任务。离线时可以查看上次同步的清单，重新连上并核对数据后再编辑。更新逾期状态时减少重复排序。
-
-**我的和刷新**
-
-- 「我的」保留卡片式头图和精简入口。点「常用工具」旁的「编辑」，可移除、重新排序或恢复默认，最多保留四项。
-- 在设置里切换账号，也可以长按底栏「我的」，滑到目标账号后松手。退出登录收在页面底部。
-- 下拉刷新时，进度圈会逐渐展开显示「松手刷新」。
-
-**同步和数据**
-
-- 「我的」右上角的云朵会显示个人资料、今天、近期课表、通知和好友等页面的手动刷新状态。点开可查看进度、更新时间和失败原因，重试时只处理失败项。
-- 页面刷新和后台同步会共用正在请求的相同数据。网络恢复时优先重试失败项，减少启动、课表、小组件和通知的重复请求。
-- 课表、考试或任务数据不完整时，保留上次完整记录。系统日历导出遇到异常数据时停止，避免误删。
-- 修复切换账号后旧请求干扰下一课通知的问题。跨零点仍在进行的课程和考试会保留通知，考后提醒按学期判断修读状态。
 
 [查看全部版本](https://github.com/Dos7t3r/RUFREE-UPDATEs/releases)
 
